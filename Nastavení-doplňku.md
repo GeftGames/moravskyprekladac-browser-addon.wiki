@@ -1,3 +1,7 @@
+## Aktivováno
+- je-li aktivováno funguje překládání nebo překlad přes kontextovou nabídku myši
+- alternativa k aktivaci ve Správci doplňků prohlížeče
+
 ## Typ překládání
 ### textNodeId
 - mělo by jít o nejbezpečnější způsob z hlediska zásahů do stránky
@@ -13,4 +17,4 @@
 - (simpleDimpleReplace) ?
 
 ## Překládat pouze české stránky
-- jenom ty stránky co mají atribut `lang="cs"` v `head` 
+- jenom ty stránky co mají atribut `lang="cs"` v `<html>` 
