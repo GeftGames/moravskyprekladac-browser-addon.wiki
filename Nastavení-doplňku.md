@@ -1,6 +1,7 @@
 ## Aktivováno
 - je-li aktivováno funguje překládání nebo překlad přes kontextovou nabídku myši
 - alternativa k aktivaci ve Správci doplňků prohlížeče
+- je-li **Aktivováno** nastaveno na NE, vzhled doplňku je šedý
 
 ## Typ překládání
 ### textNodeId
