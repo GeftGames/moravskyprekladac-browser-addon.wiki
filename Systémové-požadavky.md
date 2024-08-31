@@ -3,6 +3,6 @@
 - testováno na Google Chrome 124.0.6367.78
 
 # Firefox
-- přítomnost `background.scripts` a `background.page` v manifestu omezuje prohlížeč na minimální verzi [Firefox 120](https://developer.mozilla.org/en-US/docs/Mozilla/Add-ons/WebExtensions/manifest.json/background#browser_support:~:text=Before%20Firefox%20120%2C%20Firefox%20did%20not%20start%20the%20background%20page%20if%20service_worker%20was%20present%20(see%20Firefox%20bug%201860304).%20From%20Firefox%20121%2C%20the%20background%20page%20starts%20as%20expected%2C%20regardless%20of%20the%20presence%20of%20service_worker.)
+- přítomnost `background.scripts` a `background.page` v manifestu omezuje prohlížeč na minimální verzi [Firefox 121](https://developer.mozilla.org/en-US/docs/Mozilla/Add-ons/WebExtensions/manifest.json/background#browser_support:~:text=Before%20Firefox%20120%2C%20Firefox%20did%20not%20start%20the%20background%20page%20if%20service_worker%20was%20present%20(see%20Firefox%20bug%201860304).%20From%20Firefox%20121%2C%20the%20background%20page%20starts%20as%20expected%2C%20regardless%20of%20the%20presence%20of%20service_worker.)
 - testováno na Firefox 124.0.1
 - Ve Správci doplňků (_about:addons_) v sekci "Oprávnění" je nutné povolit "Přistupovat k vašim datům pro všechny webové stránky"
