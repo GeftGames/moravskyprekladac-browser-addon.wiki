@@ -1,5 +1,5 @@
 # Koncepce
-- doplněk je koncipován jako cross-browser extension, tedy jeden kód na všechny prohlížeče
+- doplněk je koncipován jako cross-browser extension, tedy "jeden" kód na všechny prohlížeče
 
 # Prohlížeče
 ## Google Chrome
