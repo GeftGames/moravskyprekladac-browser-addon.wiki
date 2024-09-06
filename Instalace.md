@@ -5,7 +5,7 @@
 - Není ve _Chrome Web Store_ (aktuálně se neplánuje přidání do store, neboť přidávání je zpoplatněno)
 
 ### Manuálně nainstalovat
-1. stáhnout ze složky [sourcecode](https://github.com/GeftGames/moravskyprekladac.web/tree/main/build/v1), stáhnout .crx nebo .zip soubor, nejlépe v poslední verzi. Bude-li mít souborem .crx prohlížeč nebo i systém problém, stáhněte zip.
+1. stáhnout ze složky [sourcecode](https://github.com/GeftGames/moravskyprekladac.web/tree/main/build/v1), stáhnout .zip soubor (popřípadě .crx), nejlépe v poslední verzi. (Se souborem .crx může mít prohlížeč nebo i systém problém, stáhněte zip.)
 2. Otevřít chrome://extensions
 ![](https://github.com/GeftGames/moravskyprekladac.web/blob/main/wiki%20images/open.png?raw=true)
 
