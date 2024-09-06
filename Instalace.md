@@ -21,9 +21,3 @@
 
 ## Edge
 - Není ve _Microsoft Edge Add-ons_ (aktuálně se neplánuje přidání do store, neboť k přidávání je nutný zástupce - fyzická osoba)
-
-# Je doplněk bezpečný?
-- Veškerý kód je na volně prohlédnutelný na Githubu
-- Soubor zip i crx lze vyextrahovat a můžete se podívat na kód
-- Doplněk nenačítá žádné soubory z internetu ani nic neodesílá, používá pouze své vnitřní soubory
-- Doplněk před použitím můžete otestovat ve [VirusTotal](https://www.virustotal.com/gui/home/upload)
