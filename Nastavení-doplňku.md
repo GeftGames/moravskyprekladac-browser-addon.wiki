@@ -18,4 +18,5 @@
 - (simpleDimpleReplace) ?
 
 ## Překládat pouze české stránky
-- jenom ty stránky co mají atribut `lang="cs"` v `<html>` 
+- jenom ty stránky co mají atribut `lang="cs"` v `<html>` (většina stránek v češtině má atribut `lang`)
+- doplněk umí překládat jenom z češtiny
