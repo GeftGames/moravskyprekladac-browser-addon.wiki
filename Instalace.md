@@ -5,10 +5,16 @@
 - Není ve _Chrome Web Store_ (aktuálně se neplánuje přidání do store, neboť přidávání je zpoplatněno)
 
 ### Manuálně nainstalovat
-1. stáhnout ze složky [sourcecode](https://github.com/GeftGames/moravskyprekladac.web/tree/main/build/v1), stáhnout .crx nebo .zip soubor, nejlépe v poslední verzi
+1. stáhnout ze složky [sourcecode](https://github.com/GeftGames/moravskyprekladac.web/tree/main/build/v1), stáhnout .crx nebo .zip soubor, nejlépe v poslední verzi. Bude-li mít souborem .crx prohlížeč nebo i systém problém, stáhněte zip.
 2. Otevřít chrome://extensions
+![](https://github.com/GeftGames/moravskyprekladac.web/blob/main/wiki%20images/open.png?raw=true)
+
 3. Povolit Režim pro vývojáře
+![](https://github.com/GeftGames/moravskyprekladac.web/blob/main/wiki%20images/developer.png?raw=true)
+
 4. Přetáhnout na stánku soubor .crx nebo .zip
+![](https://github.com/GeftGames/moravskyprekladac.web/blob/main/wiki%20images/drag%20drop.png?raw=true)
+![](https://github.com/GeftGames/moravskyprekladac.web/blob/main/wiki%20images/drag%20drop2.png?raw=true)
 
 # Opera
 - Není v _Opera Add-ons store_ (aktuálně není možné přidání do store, neboť store nepodporuje doplňky se soubory *.trw_a, asi bude nutné .trw_a obalit do .json)
