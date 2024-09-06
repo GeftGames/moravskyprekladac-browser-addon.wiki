@@ -1,7 +1,7 @@
 Vítejte na wiki doplňku moravského překladače!
 
 ### K instalaci
-- [Jak nainstalovat doplněk?](https://github.com/GeftGames/moravskyprekladac.web/wiki/Nastaven%C3%AD-dopl%C5%88ku)
+- [Jak nainstalovat doplněk?](https://github.com/GeftGames/moravskyprekladac.web/wiki/Instalace)
 
 - [Jaké jsou systémové požadavky?](https://github.com/GeftGames/moravskyprekladac.web/wiki/Syst%C3%A9mov%C3%A9-po%C5%BEadavky)
 
