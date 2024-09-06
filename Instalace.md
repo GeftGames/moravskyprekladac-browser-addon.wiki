@@ -1,7 +1,7 @@
-# Firefox
+## Firefox
 - [Nainstalovat z webu Mozilla Add-ons](https://addons.mozilla.org/en-US/firefox/addon/moravsk%C3%BD-p%C5%99eklada%C4%8D-pro-web/)
 
-# Chrome
+## Chrome
 - Není ve _Chrome Web Store_ (aktuálně se neplánuje přidání do store, neboť přidávání je zpoplatněno)
 
 ### Manuálně nainstalovat
@@ -16,8 +16,13 @@
 ![](https://github.com/GeftGames/moravskyprekladac.web/blob/main/wiki%20images/drag%20drop.png?raw=true)
 ![](https://github.com/GeftGames/moravskyprekladac.web/blob/main/wiki%20images/drag%20drop2.png?raw=true)
 
-# Opera
+## Opera
 - Není v _Opera Add-ons store_ (aktuálně není možné přidání do store, neboť store nepodporuje doplňky se soubory *.trw_a, asi bude nutné .trw_a obalit do .json)
 
-# Edge
+## Edge
 - Není ve _Microsoft Edge Add-ons_ (aktuálně se neplánuje přidání do store, neboť k přidávání je nutný zástupce - fyzická osoba)
+
+# Je doplněk bezpečný?
+- Veškerý kód je na volně prohlédnutelný na Githubu
+- Soubor zip i crx lze vyextrahovat a můžete se podívat na kód
+- Doplněk nenačítá žádné soubory z internetu ani nic neodesílá, používá pouze své vnitřní soubory
