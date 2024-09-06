@@ -20,3 +20,7 @@
 ## Překládat pouze české stránky
 - jenom ty stránky co mají atribut `lang="cs"` v `<html>` (většina stránek v češtině má atribut `lang`)
 - doplněk umí překládat jenom z češtiny
+
+## Z menu myši
+- Označit text na stránce, pravým tlačítkem myši kliknout na text a zvolit "Přeložit označený text"
+- Překládání funguje pouze, když je doplněk aktivován
